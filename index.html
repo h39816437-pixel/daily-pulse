@@ -1,34 +1,7 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>热点聚合站 · Daily Pulse</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="topbar">
-    <div class="brand"><span class="brand-mark">◈</span><span>Daily Pulse</span></div>
-    <nav><a class="active" href="#home">今日热点</a><a href="#archive">往期归档</a><a href="#about">使用说明</a></nav>
-    <button class="ghost-btn" id="exportBtn">导出数据 ↗</button>
-  </header>
-
-  <main id="home">
-    <section class="hero">
-      <div><p class="eyebrow">CONTENT INTELLIGENCE · <span id="todayLabel"></span></p><h1>把每天的热点，<em>变成可行动的灵感。</em></h1><p class="hero-copy">集中整理热点话题、对标案例和可下载资源。每天更新一次，让团队和用户随时找到值得关注的内容。</p><div class="hero-actions"><button class="primary-btn" id="openAdmin">＋ 发布今日内容</button><button class="text-btn" onclick="document.querySelector('#feed').scrollIntoView({behavior:'smooth'})">浏览内容 ↓</button></div></div>
-      <div class="hero-stats"><div><strong id="topicCount">0</strong><span>今日话题</span></div><div><strong id="resourceCount">0</strong><span>可用资源</span></div><div><strong id="categoryCount">0</strong><span>内容分类</span></div></div>
-    </section>
-
-    <section class="toolbar" id="feed"><div class="section-title"><span class="live-dot"></span><h2>今日内容</h2><span class="date-chip" id="dateChip"></span></div><div class="filters" id="filters"></div></section>
-    <section class="content-grid" id="cards"></section>
-    <section class="empty" id="emptyState" hidden><div class="empty-icon">✦</div><h3>还没有内容</h3><p>点击“发布今日内容”，开始建立你的热点资料库。</p></section>
-
-    <section class="about" id="about"><div><p class="eyebrow">HOW IT WORKS</p><h2>三步，建立你的内容资产库</h2></div><div class="steps"><div><b>01</b><h3>每天收集</h3><p>按分类记录热点话题和对标链接。</p></div><div><b>02</b><h3>上传资源</h3><p>把图片、文档、视频等资料一起归档。</p></div><div><b>03</b><h3>分享给用户</h3><p>部署到 GitHub Pages，打开链接即可访问。</p></div></div></section>
-  </main>
-
-  <div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><p class="eyebrow">NEW ENTRY</p><h2>发布一条热点</h2><form id="entryForm"><label>话题标题<input required name="title" placeholder="例如：AI Agent 正在改变电商客服" /></label><div class="form-row"><label>分类<select name="category"><option>AI & 科技</option><option>商业 & 品牌</option><option>设计 & 文化</option><option>社会 & 生活</option></select></label><label>热度<select name="heat"><option>高热</option><option>中热</option><option>观察</option></select></label></div><label>一句话摘要<textarea required name="summary" rows="3" placeholder="用一句话说清楚这条热点的价值…"></textarea></label><label>对标链接<input type="url" name="url" placeholder="https://" /></label><label>上传资源<input type="file" name="file" accept="image/*,.pdf,.doc,.docx,.ppt,.pptx,.zip,.mp4" /><small>文件会保存在当前浏览器中，建议单个文件不超过 5MB。</small></label><button class="primary-btn full" type="submit">发布内容</button></form></div></div>
-  <script src="app.js"></script>
-</body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily Pulse · 资源聚合站</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="topbar"><a class="brand" href="./">◈ Daily Pulse</a><nav><a href="#feed">资源精选</a></nav><a class="ghost-btn" id="adminLink" href="?admin=1">内容管理</a></header>
+<main><section class="hero"><div><p class="eyebrow">DAILY COLLECTION · 每天发现好内容</p><h1>你的兴趣资源，<em>在这里汇合。</em></h1><p class="hero-copy">游戏、漫文、教程与每日热点，收藏每一份值得分享的好资源。</p></div><div class="hero-stats"><div><strong id="topicCount">0</strong><span>收录内容</span></div><div><strong id="resourceCount">0</strong><span>资源链接</span></div><div><strong id="categoryCount">7</strong><span>分类</span></div></div></section>
+<section class="admin-panel" id="adminPanel" hidden><h2>内容工作台</h2><p>编辑后导出 data.json，上传 GitHub 覆盖同名文件，所有用户即可看到更新。</p><div class="admin-actions"><button class="primary-btn" id="openAdmin">＋ 新增内容</button><button class="ghost-btn" id="manageCategories">管理分类</button><button class="ghost-btn" id="exportBtn">导出 data.json</button><label class="ghost-btn">导入数据<input type="file" id="importFile" accept=".json" hidden></label><button class="ghost-btn" id="resetDraft">使用线上版本</button></div><p id="draftStatus" role="status"></p></section>
+<p id="loadStatus" class="load-status" role="status">正在加载…</p><section class="toolbar" id="feed"><div class="section-title"><span class="live-dot"></span><h2>资源精选</h2></div><div class="filters" id="filters"></div></section><section id="cards" class="content-grid"></section><section id="emptyState" class="empty" hidden><h3>这里还没有内容</h3><p>新的好资源即将到来。</p></section></main>
+<dialog id="entryDialog"><div class="modal"><button class="close" data-close aria-label="关闭">×</button><h2 id="formTitle">新增内容</h2><form id="entryForm"><label>标题<input required name="title" maxlength="120"></label><div class="form-row"><label>分类<select name="category" id="categorySelect"></select></label><label>日期<input name="date" type="date" required></label></div><label>内容介绍<textarea required name="summary" rows="3" maxlength="2000" placeholder="可填写资源说明及提取码"></textarea></label><label>对标链接（选填）<input type="url" name="url" placeholder="https://"></label><label>资源链接（选填）<input type="url" name="resourceUrl" placeholder="粘贴完整网盘或网页链接"><small>支持 http:// 或 https://；提取码请写在内容介绍中。</small></label><button class="primary-btn full">保存草稿</button></form></div></dialog>
+<dialog id="categoryDialog"><div class="modal"><button class="close" data-close aria-label="关闭">×</button><h2>管理分类</h2><form class="add-category" id="categoryForm"><input required name="category" maxlength="30" placeholder="新分类名称" aria-label="新分类"><button>添加</button></form><div id="categoryList"></div><p class="hint">删除分类时，内容移到其他分类。至少保留一个分类。</p></div></dialog><script src="app.js"></script></body></html>
