@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>热点聚合站 · Daily Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">◈</span><span>Daily Pulse</span></div>
+    <nav><a class="active" href="#home">今日热点</a><a href="#archive">往期归档</a><a href="#about">使用说明</a></nav>
+    <button class="ghost-btn" id="exportBtn">导出数据 ↗</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div><p class="eyebrow">CONTENT INTELLIGENCE · <span id="todayLabel"></span></p><h1>把每天的热点，<em>变成可行动的灵感。</em></h1><p class="hero-copy">集中整理热点话题、对标案例和可下载资源。每天更新一次，让团队和用户随时找到值得关注的内容。</p><div class="hero-actions"><button class="primary-btn" id="openAdmin">＋ 发布今日内容</button><button class="text-btn" onclick="document.querySelector('#feed').scrollIntoView({behavior:'smooth'})">浏览内容 ↓</button></div></div>
+      <div class="hero-stats"><div><strong id="topicCount">0</strong><span>今日话题</span></div><div><strong id="resourceCount">0</strong><span>可用资源</span></div><div><strong id="categoryCount">0</strong><span>内容分类</span></div></div>
+    </section>
+
+    <section class="toolbar" id="feed"><div class="section-title"><span class="live-dot"></span><h2>今日内容</h2><span class="date-chip" id="dateChip"></span></div><div class="filters" id="filters"></div></section>
+    <section class="content-grid" id="cards"></section>
+    <section class="empty" id="emptyState" hidden><div class="empty-icon">✦</div><h3>还没有内容</h3><p>点击“发布今日内容”，开始建立你的热点资料库。</p></section>
+
+    <section class="about" id="about"><div><p class="eyebrow">HOW IT WORKS</p><h2>三步，建立你的内容资产库</h2></div><div class="steps"><div><b>01</b><h3>每天收集</h3><p>按分类记录热点话题和对标链接。</p></div><div><b>02</b><h3>上传资源</h3><p>把图片、文档、视频等资料一起归档。</p></div><div><b>03</b><h3>分享给用户</h3><p>部署到 GitHub Pages，打开链接即可访问。</p></div></div></section>
+  </main>
+
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><p class="eyebrow">NEW ENTRY</p><h2>发布一条热点</h2><form id="entryForm"><label>话题标题<input required name="title" placeholder="例如：AI Agent 正在改变电商客服" /></label><div class="form-row"><label>分类<select name="category"><option>AI & 科技</option><option>商业 & 品牌</option><option>设计 & 文化</option><option>社会 & 生活</option></select></label><label>热度<select name="heat"><option>高热</option><option>中热</option><option>观察</option></select></label></div><label>一句话摘要<textarea required name="summary" rows="3" placeholder="用一句话说清楚这条热点的价值…"></textarea></label><label>对标链接<input type="url" name="url" placeholder="https://" /></label><label>上传资源<input type="file" name="file" accept="image/*,.pdf,.doc,.docx,.ppt,.pptx,.zip,.mp4" /><small>文件会保存在当前浏览器中，建议单个文件不超过 5MB。</small></label><button class="primary-btn full" type="submit">发布内容</button></form></div></div>
+  <script src="app.js"></script>
+</body></html>
