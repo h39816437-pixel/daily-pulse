@@ -5,7 +5,7 @@
 
 仓库：https://github.com/h39816437-pixel/daily-pulse
 公开页：https://h39816437-pixel.github.io/daily-pulse/
-管理页：https://h39816437-pixel.github.io/daily-pulse/?admin=1
+管理页：在网站地址末尾添加 `?admin=1`，请自行收藏。公开页面不显示管理入口。隐藏入口只是减少展示，发布权限仍由 GitHub 账号控制。
 
 网站是独立资源分享站，非夸克官方服务。主题为夸克网盘热点和实用小工具，保留七个可增删的分类。
 
