@@ -32,6 +32,39 @@
   },
   "entries": [
     {
+      "id": "ef35eda8-93f9-4359-a45d-767ffbfca41f",
+      "section": "tutorials",
+      "title": "闲鱼全流程",
+      "summary": "闲鱼全流程",
+      "category": "高阶教学",
+      "date": "2026-12-21",
+      "url": "",
+      "resourceUrl": "https://cdn.doumvip.com/2a8610d8edc4f8dfc91ce720f9890aaa.mp4",
+      "videoUrl": ""
+    },
+    {
+      "id": "606de261-7882-4e7e-bb87-6f32dce00c9a",
+      "section": "tutorials",
+      "title": "B站基础&矩阵",
+      "summary": "B站基础&矩阵",
+      "category": "高阶教学",
+      "date": "2026-12-21",
+      "url": "",
+      "resourceUrl": "https://cdn.doumvip.com/c8ef46f9b6ce9b1efae631abeaeb5bfb.mp4",
+      "videoUrl": ""
+    },
+    {
+      "id": "c4e0ce87-58c4-48ce-88eb-aef4aa9c7dbb",
+      "section": "tutorials",
+      "title": "个人公众号注册与回复",
+      "summary": "个人公众号注册与回复",
+      "category": "实用技巧",
+      "date": "2026-12-21",
+      "url": "",
+      "resourceUrl": "https://cdn.doumvip.com/f5c45dc430d9c16df4f9194bfb716b99.mp4",
+      "videoUrl": ""
+    },
+    {
       "id": "774d0f08-11b9-4603-bb51-cb2e768f3c77",
       "section": "tutorials",
       "title": "夸克签约与报备",
@@ -39,8 +72,8 @@
       "category": "入门指南",
       "date": "2026-12-21",
       "url": "",
-      "resourceUrl": "",
-      "videoUrl": "./video-3ca2feb0-ddb0-4c4b-8bdc-9a10eb6b9937.mp4"
+      "resourceUrl": "https://cdn.doumvip.com/e5cc0020604dfde4a2737bcac2f19518.mp4",
+      "videoUrl": ""
     },
     {
       "id": "4239edee-c70e-4944-9f38-5cc50cfe3205",
