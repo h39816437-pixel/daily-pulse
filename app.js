@@ -53,8 +53,8 @@ $('#searchInput').oninput=e=>{query=e.target.value.trim().toLowerCase();render()
 $('#timeFilter').onchange=e=>{timeRange=e.target.value;$('#customDates').hidden=timeRange!=='custom';render()};
 $('#startDate').onchange=e=>{startDate=e.target.value;render()};
 $('#endDate').onchange=e=>{endDate=e.target.value;render()};
-function resetImagePreview(){const img=$('#imagePreview');img.removeAttribute('src');img.hidden=true;if(previewImageUrl){URL.revokeObjectURL(previewImageUrl);previewImageUrl=''}}
-function showImagePreview(url){resetImagePreview();if(url){$('#imagePreview').src=url;$('#imagePreview').hidden=false}}
+function resetImagePreview(){const img=$('#imagePreview');img.removeAttribute('src');img.hidden=true;$('#imageFallback').hidden=true;if(previewImageUrl){URL.revokeObjectURL(previewImageUrl);previewImageUrl=''}}
+function showImagePreview(url){resetImagePreview();if(url){$('#imagePreview').onerror=()=>{$('#imagePreview').hidden=true;$('#imageFallback').hidden=false;$('#imageStatus').textContent='图片文件尚未上传到 GitHub，请下载待上传文件后上传。'};$('#imagePreview').src=url;$('#imagePreview').hidden=false}}
 async function acceptImageFile(file){if(!file)return;const ext=(file.name.split('.').pop()||'png').toLowerCase();if(!['png','jpg','jpeg','webp'].includes(ext)||file.size>5*1000*1000||!file.size)return alert('请选择非空、5MB以内的 PNG/JPG/WebP 图片。');const path='./cover-'+crypto.randomUUID()+'.'+(ext==='jpeg'?'jpg':ext);pendingImages.set(path,file);$('#imageUrl').value=path;resetImagePreview();previewImageUrl=URL.createObjectURL(file);$('#imagePreview').src=previewImageUrl;$('#imagePreview').hidden=false;$('#imageStatus').textContent='图片预览就绪。保存后请下载图片并上传到 GitHub 根目录。'}
 $('#imageFile').onchange=e=>acceptImageFile(e.target.files[0]);
 $('#entryForm').addEventListener('paste',e=>{const item=[...(e.clipboardData?.items||[])].find(x=>x.type.startsWith('image/'));if(item){e.preventDefault();acceptImageFile(item.getAsFile())}});
