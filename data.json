@@ -1,1 +1,57 @@
-{"version":2,"categories":["游戏","漫文","教程","热点","资料","测试/壁纸","其他"],"entries":[]}
+{
+  "version": 3,
+  "categories": [
+    "游戏",
+    "漫文",
+    "教程",
+    "热点",
+    "资料",
+    "测试/壁纸",
+    "其他"
+  ],
+  "boardCategories": {
+    "resources": [
+      "游戏",
+      "漫文",
+      "教程",
+      "热点",
+      "资料",
+      "测试/壁纸",
+      "其他"
+    ],
+    "tools": [
+      "AI工具",
+      "图片处理",
+      "其他"
+    ],
+    "tutorials": [
+      "入门指南",
+      "高阶教学",
+      "实用技巧"
+    ]
+  },
+  "entries": [
+    {
+      "id": "4239edee-c70e-4944-9f38-5cc50cfe3205",
+      "section": "resources",
+      "title": "大城楠",
+      "summary": "大城楠",
+      "category": "热点",
+      "date": "2026-12-18",
+      "url": "https://v.douyin.com/0BBSD9yVDYg/",
+      "resourceUrl": "",
+      "videoUrl": ""
+    },
+    {
+      "id": "801e7141-7012-45a5-9401-59b24197b64a",
+      "section": "resources",
+      "title": "亚托莉音乐",
+      "summary": "亚托莉音乐 纯净无广听歌看小说下载教程 + 完整玩法\n搜索对标词：抖音搜索「亚托莉音乐」「软件下载」",
+      "category": "教程",
+      "date": "2026-12-18",
+      "url": "https://v.kuaishou.com/Jdb5pdnp",
+      "resourceUrl": "",
+      "videoUrl": ""
+    }
+  ]
+}
