@@ -32,6 +32,21 @@
   },
   "entries": [
     {
+      "id": "ff81585b-7a2e-4e0f-a3f9-3e882e760fc5",
+      "section": "tools",
+      "showImage": false,
+      "title": "竖屏工坊",
+      "summary": "竖屏工坊",
+      "category": "抖啦咪后台工具集",
+      "date": "2026-12-23",
+      "url": "",
+      "pinned": true,
+      "order": 0,
+      "resourceUrl": "https://workshop.doumvips.com/login",
+      "videoUrl": "",
+      "imageUrl": ""
+    },
+    {
       "id": "7cbe9751-b7fb-4fd3-854d-d6e79a66400a",
       "section": "tools",
       "title": "抖音小红书图文作品模拟器",
@@ -44,7 +59,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 0
+      "order": 2
     },
     {
       "id": "e983f4d5-a1bc-4439-bb62-7a95b9d5aae8",
@@ -59,7 +74,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 1
+      "order": 3
     },
     {
       "id": "b9609dd0-9b7f-479e-8905-d90a44f68fe9",
@@ -74,7 +89,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 2
+      "order": 7
     },
     {
       "id": "73982943-49da-4e8d-b9bc-2cc2dca2bcb1",
@@ -89,7 +104,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 3
+      "order": 47
     },
     {
       "id": "d21c4196-73c4-4c42-91c5-05289cc1fb0d",
@@ -104,7 +119,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 4
+      "order": 1
     },
     {
       "id": "d514e0e8-f413-4c22-9479-291adc8485c6",
@@ -119,7 +134,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 5
+      "order": 8
     },
     {
       "id": "419dea54-0904-445d-8c98-04e4fe5998f4",
@@ -149,7 +164,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 7
+      "order": 4
     },
     {
       "id": "407c6031-70df-46b2-bc19-168bbf506df9",
@@ -164,7 +179,7 @@
       "imageUrl": "",
       "showImage": false,
       "pinned": false,
-      "order": 8
+      "order": 5
     },
     {
       "id": "110f5b94-4adb-4eda-9b41-b02aa3cf3995",
@@ -334,17 +349,17 @@
     {
       "id": "36aea7a5-d6f7-44f1-9d45-4ea05fb057ff",
       "section": "resources",
-      "showImage": true,
       "title": "岳阳棋牌室",
       "summary": "棋牌室",
       "category": "热点",
       "date": "2026-12-21",
       "url": "https://v.douyin.com/JpFOn5hLtKA/",
-      "pinned": true,
-      "order": 20,
       "resourceUrl": "https://pan.quark.cn/s/e81f870094b9",
       "videoUrl": "",
-      "imageUrl": "https://img.remit.ee/i/kG9XTPRnlT0f"
+      "imageUrl": "https://img.remit.ee/i/kG9XTPRnlT0f",
+      "showImage": true,
+      "pinned": true,
+      "order": 20
     },
     {
       "id": "cc49d265-11fc-45ae-a74f-d318d2b52452",
@@ -354,7 +369,7 @@
       "category": "漫文",
       "date": "2026-12-22",
       "url": "https://weibo.com/5333284049/RwYYhEuiD?refer_flag=1001030103_",
-      "resourceUrl": "",
+      "resourceUrl": "https://pan.quark.cn/s/8e835e14bb06#/list/share",
       "videoUrl": "",
       "imageUrl": "https://img.remit.ee/i/sZ3l6lhs1rgK",
       "showImage": true,
@@ -404,7 +419,7 @@
       "imageUrl": "https://img.remit.ee/i/lu8IzPzlE67t",
       "showImage": true,
       "pinned": false,
-      "order": 24
+      "order": 31
     },
     {
       "id": "61943bf8-da09-4ea9-b185-ccefd08c5524",
@@ -509,7 +524,7 @@
       "imageUrl": "https://img.remit.ee/i/ateswIaKwaVj",
       "showImage": true,
       "pinned": false,
-      "order": 31
+      "order": 32
     },
     {
       "id": "77e39579-d638-45c8-b708-f694ed163a0d",
@@ -524,7 +539,7 @@
       "imageUrl": "https://img.remit.ee/i/C22JCW0B5BNK",
       "showImage": true,
       "pinned": false,
-      "order": 32
+      "order": 46
     },
     {
       "id": "7c63a672-8c96-4195-86e1-2fe96d006111",
@@ -720,6 +735,21 @@
       "showImage": true,
       "pinned": false,
       "order": 45
+    },
+    {
+      "id": "2b230ffe-1cef-48a1-b165-afbdec040d76",
+      "section": "resources",
+      "showImage": true,
+      "title": "血债血偿3中文汉化版",
+      "summary": "血债血偿3中文汉化版\n🔍对标参考：抖音【血债血偿3/下载教程】",
+      "category": "游戏",
+      "date": "2026-12-23",
+      "url": "https://v.douyin.com/wPfOJiGlbME/",
+      "pinned": false,
+      "order": 24,
+      "resourceUrl": "https://pan.quark.cn/s/a6bc5b0de37a",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/Jl2mSTjFDjZw"
     }
   ]
 }
