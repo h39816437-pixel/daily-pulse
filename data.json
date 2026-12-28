@@ -32,6 +32,66 @@
   },
   "entries": [
     {
+      "id": "f93b0aee-bd6f-43c8-a792-1c5a28a8329e",
+      "section": "resources",
+      "showImage": true,
+      "title": "馅饼店老板娘",
+      "summary": "馅饼店老板娘",
+      "category": "热点",
+      "date": "2026-12-28",
+      "url": "https://v.douyin.com/EOWmkRu5oyQ/",
+      "pinned": false,
+      "order": 20,
+      "resourceUrl": "",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/mEDR6LhcOiId"
+    },
+    {
+      "id": "c956a114-bc2b-4393-951f-f8af2bca7c36",
+      "section": "resources",
+      "showImage": true,
+      "title": "诸城小树林",
+      "summary": "诸城小树林",
+      "category": "热点",
+      "date": "2026-12-28",
+      "url": "https://v.douyin.com/XuxqfAeSLfk/",
+      "pinned": false,
+      "order": 19,
+      "resourceUrl": "",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/KqvWbJFSnRRA"
+    },
+    {
+      "id": "e46904e2-9750-4627-95f4-64820f7490c8",
+      "section": "resources",
+      "showImage": true,
+      "title": "高铁模拟器手机版",
+      "summary": "高铁模拟器手机版",
+      "category": "游戏",
+      "date": "2026-12-28",
+      "url": "https://v.douyin.com/kzocg9mATgI/",
+      "pinned": false,
+      "order": 31,
+      "resourceUrl": "https://pan.quark.cn/s/f64f1cdef914",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/9htfYCk9aZqS"
+    },
+    {
+      "id": "50801341-7320-4dc3-9a40-116391784bf8",
+      "section": "resources",
+      "showImage": true,
+      "title": "射界sektra",
+      "summary": "射界sektra",
+      "category": "游戏",
+      "date": "2026-12-28",
+      "url": "https://v.douyin.com/_5-EaC76NPg/",
+      "pinned": false,
+      "order": 24,
+      "resourceUrl": "https://pan.quark.cn/s/6cb58608996f",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/zH4MuXcBO88p"
+    },
+    {
       "id": "ff81585b-7a2e-4e0f-a3f9-3e882e760fc5",
       "section": "tools",
       "title": "天明工坊",
@@ -329,7 +389,7 @@
       "imageUrl": "https://img.remit.ee/i/31x4nO7s0PDI",
       "showImage": true,
       "pinned": false,
-      "order": 19
+      "order": 48
     },
     {
       "id": "1d62491e-3703-43a1-bc57-ae1099573372",
@@ -344,7 +404,7 @@
       "imageUrl": "https://img.remit.ee/i/1iYj5U2hUdBq",
       "showImage": true,
       "pinned": false,
-      "order": 20
+      "order": 51
     },
     {
       "id": "b8af3883-8070-456f-8f39-943fa0b270ca",
@@ -404,7 +464,7 @@
       "imageUrl": "https://img.remit.ee/i/Jl2mSTjFDjZw",
       "showImage": true,
       "pinned": false,
-      "order": 24
+      "order": 58
     },
     {
       "id": "61943bf8-da09-4ea9-b185-ccefd08c5524",
@@ -484,17 +544,17 @@
     {
       "id": "ea08227a-3a2b-4077-8d3e-c5671b58b4ee",
       "section": "tutorials",
-      "showImage": false,
       "title": "Link3聚合页落地流程",
       "summary": "Link3网址：https://link3.cc/user\nVLink网址：https://vlink.cc/",
       "category": "实用技巧",
       "date": "2026-12-21",
       "url": "",
-      "pinned": false,
-      "order": 30,
       "resourceUrl": "https://cdn.doumvip.com/2f8d8081359b462f751a0beb18649fb0.mp4",
       "videoUrl": "",
-      "imageUrl": ""
+      "imageUrl": "",
+      "showImage": false,
+      "pinned": false,
+      "order": 30
     },
     {
       "id": "4d592038-1162-4ea9-a58f-106a079b7fea",
@@ -509,7 +569,7 @@
       "imageUrl": "https://img.remit.ee/i/lu8IzPzlE67t",
       "showImage": true,
       "pinned": false,
-      "order": 31
+      "order": 43
     },
     {
       "id": "8cea71ba-0042-476a-9713-41d48acb65cf",
@@ -689,7 +749,7 @@
       "imageUrl": "https://img.remit.ee/i/zCOGRUMcZMGI",
       "showImage": true,
       "pinned": false,
-      "order": 43
+      "order": 59
     },
     {
       "id": "020eae48-54bf-4815-9a6b-b51f247ae53d",
@@ -764,7 +824,7 @@
       "imageUrl": "https://img.remit.ee/i/kG9XTPRnlT0f",
       "showImage": true,
       "pinned": false,
-      "order": 48
+      "order": 61
     },
     {
       "id": "2e09af58-4daf-4bd8-a3bd-d7a7fab0e057",
@@ -809,7 +869,7 @@
       "imageUrl": "https://img.remit.ee/i/ItwHuXQNRqqd",
       "showImage": true,
       "pinned": false,
-      "order": 51
+      "order": 60
     },
     {
       "id": "c0c77514-c3e1-4ebb-bd1d-60743e364b93",
