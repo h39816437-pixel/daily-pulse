@@ -32,6 +32,21 @@
   },
   "entries": [
     {
+      "id": "0cbb2fe2-016c-47c7-8784-8eab7638ef37",
+      "section": "resources",
+      "showImage": true,
+      "title": "海兔app下载",
+      "summary": "海兔app下载",
+      "category": "教程",
+      "date": "2026-12-30",
+      "url": "https://v.douyin.com/RYWZM55g1PA/",
+      "pinned": false,
+      "order": 26,
+      "resourceUrl": "",
+      "videoUrl": "",
+      "imageUrl": "https://img.remit.ee/i/4yF5K928oP7H"
+    },
+    {
       "id": "03514bdd-27c1-43a8-9dcd-26632cee974f",
       "section": "resources",
       "showImage": true,
@@ -71,7 +86,7 @@
       "date": "2026-12-30",
       "url": "https://v.douyin.com/b5oFrQDxo6I/",
       "pinned": false,
-      "order": 26,
+      "order": 43,
       "resourceUrl": "",
       "videoUrl": "",
       "imageUrl": "https://img.remit.ee/i/MsWvSdnwrWqO"
@@ -734,7 +749,7 @@
       "imageUrl": "https://img.remit.ee/i/jmnYszkjfY2z",
       "showImage": true,
       "pinned": false,
-      "order": 43
+      "order": 68
     },
     {
       "id": "020eae48-54bf-4815-9a6b-b51f247ae53d",
